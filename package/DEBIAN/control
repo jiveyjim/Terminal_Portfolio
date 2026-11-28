@@ -1,0 +1,11 @@
+Package: james-makori-portfolio
+Version: 0.1.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: James Makori Nyangau
+Description: C++ terminal portfolio and CV downloader
+ A command-line portfolio application displaying the developer's
+ information, technical skills and projects.
+ It also downloads the CV PDF from GitHub using libcurl.
+Depends: libcurl4t64
