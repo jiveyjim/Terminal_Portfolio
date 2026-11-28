@@ -10,7 +10,7 @@ using namespace std;
 // TERMINAL COLOURS AND FORMATTING
 // ==========================================
 const string CV_URL =
-    "https://raw.githubusercontent.com/USERNAME/REPOSITORY/BRANCH/James_Makori_Nyangau_CV.pdf";
+    "https://raw.githubusercontent.com/jiveyjim/Terminal_Portfolio/main/CV/JAMES%20MAKORI%20CV.pdf";
 const string RESET = "\033[0m";
 const string BOLD = "\033[1m";
 
